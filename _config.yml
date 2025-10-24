@@ -1,0 +1,40 @@
+site: Mạnh Tài
+title: Mạnh Tài
+permalink: pretty
+
+strict_front_matter: true
+liquid:
+  error_mode: strict
+  
+baseurl: ""
+
+highlighter: none
+
+exclude:
+  - '.jekyll-cache'
+  - 'Gemfile'
+  - 'Gemfile.lock'
+  - 'archive/'
+  
+compress_html:
+  clippings: all
+  comments: ["<!-- ", " -->"]
+
+sass:
+  sass_dir: _sass
+  style:    :compressed
+
+kramdown:
+  html_to_native: true
+
+target-blank:
+  add_css_classes: external-link
+
+plugins:
+  - jekyll-target-blank
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
